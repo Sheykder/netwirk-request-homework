@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <title>Browser API Training</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1 id="greeting">Привіт, Незнайомець</h1>
+    <input type="text" id="nameInput" placeholder="Ваше ім'я" />
+    <button id="saveName">Зберегти</button>
+    <button id="logout" class="hidden">Вийти</button>
+
+    <hr>
+
+    <h2>Інспектор URL</h2>
+    <ul id="urlInfo"></ul>
+
+    <hr>
+
+    <h2>Випадковий факт</h2>
+    <button id="factBtn">Дізнатись факт</button>
+    <p id="fact"></p>
+
+    <hr>
+
+    <!-- Cookie banner -->
+    <div id="cookieBanner">
+        Ми використовуємо кукі.
+        <button id="acceptCookies">OK</button>
+    </div>
+
+    <hr>
+
+    <h2>GitHub пошук</h2>
+    <input type="text" id="githubInput" placeholder="GitHub username">
+    <button id="githubBtn">Знайти</button>
+    <div id="githubResult"></div>
+
+    <hr>
+
+    <h2>Фільтр</h2>
+    <button class="filter" data-filter="all">Усі</button>
+    <button class="filter" data-filter="active">Активні</button>
+    <button class="filter" data-filter="completed">Завершені</button>
+
+    <hr>
+
+    <h2>SPA</h2>
+    <nav>
+        <a href="/" data-page="home">Головна</a>
+        <a href="/about" data-page="about">Про нас</a>
+        <a href="/contacts" data-page="contacts">Контакти</a>
+    </nav>
+    <div id="content"></div>
+
+    <hr>
+
+    <h2>Курс валют НБУ</h2>
+    <ul id="rates"></ul>
+
+    <hr>
+
+    <h2>Копіювальник</h2>
+    <textarea id="copyText">Скопіюй мене</textarea>
+    <button id="copyBtn">Копіювати</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

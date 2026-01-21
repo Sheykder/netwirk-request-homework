@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#cookieBanner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    display: none;
+}
+
+.filter.active {
+    background: #007bff;
+    color: white;
+}
+
+.error {
+    color: red;
+}
